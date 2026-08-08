@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RoadSoS</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- LEAFLET CSS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>🚑 RoadSoS</h1>
+        <p>Help when every second matters</p>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <h2>Emergency Road Assistance System</h2>
+
+        <p>
+            Find nearby hospitals, police stations,
+            and emergency support instantly.
+        </p>
+
+        <button id="sosBtn">🚨 SOS NOW</button>
+        <button id="darkModeBtn">🌙 Dark Mode</button>
+        <button id="voiceBtn">🎙️ Voice Help</button>
+        <button id="smsBtn">📩 Send Emergency SMS</button>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="location-section">
+
+        <div class="location-container">
+
+            <!-- LEFT SIDE -->
+
+            <div class="location-info">
+
+                <h2>📍 Your Current Location</h2>
+
+                <p id="location">
+                    Detecting location...
+                </p>
+
+                <br><br>
+
+                <h2>🚨 Emergency Status</h2>
+
+                <p id="statusText">
+
+                    Waiting for SOS activation...
+
+                </p>
+
+            </div>
+
+
+            <!-- RIGHT SIDE IMAGE -->
+
+            <div class="ambulance-image">
+
+                <img src="ambulance.png" alt="Ambulance">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+
+    <!-- MAP -->
+    <section class="map-section">
+
+        <h2>🗺️ Emergency Map</h2>
+
+        <div id="map"></div>
+
+    </section>
+
+   <section class="hospital-list">
+
+        <h2>🏥 Nearby Hospitals</h2>
+
+        <ul id="hospitalList">
+
+            <li>Waiting for SOS activation...</li>
+
+        </ul>
+
+    </section>
+    
+    <!-- CONTACTS -->
+    <section class="contacts">
+
+        <!-- AMBULANCE -->
+
+        <div class="card" onclick="confirmCall('108','Ambulance')">
+
+            <h3>🚑 Ambulance</h3>
+
+            <p>Call 108</p>
+
+        </div>
+
+
+        <!-- POLICE -->
+
+        <div class="card" onclick="confirmCall('100','Police')">
+
+            <h3>🚓 Police</h3>
+
+            <p>Call 100</p>
+
+        </div>
+
+
+        <!-- FIRE SERVICE -->
+
+        <div class="card" onclick="confirmCall('101','Fire Service')">
+
+            <h3>🔥 Fire Service</h3>
+
+            <p>Call 101</p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>RoadSoS © 2026</p>
+    </footer>
+
+    <!-- LEAFLET JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- JS FILE -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
